@@ -6,9 +6,9 @@ description: >-
 
 theme: just-the-docs
 
-# Project site lives at https://everettjf.github.io/atosl-rs/.
+# Project site lives at https://asp.run/atosl-rs/.
 # The Pages workflow overrides baseurl with the deployment base path.
-url: https://everettjf.github.io
+url: https://asp.run
 baseurl: /atosl-rs
 
 search_enabled: true
